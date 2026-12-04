@@ -1,4 +1,4 @@
-📊 Customer Churn Analysis and Prediction
+Task-3 📊 Customer Churn Analysis and Prediction
 This project was completed as part of my Machine Learning Internship .
 
 The objective of the project was to analyze telecom customer data and predict whether a customer is likely to churn, so that businesses can identify at-risk customers and take early retention actions.
@@ -70,6 +70,9 @@ Scikit-learn
 XGBoost
 Joblib
 Streamlit
+
+🛠️ SMOTE Application 
+I have added 2 colab file. In task-3 one can see how imbalanced data work.In task.3-smote I applied smote technique to understand how smote work. Why it is important to understand balanceddata and unbalanced dataset.
 
 📌 Conclusion
 The internship task helped me understand the complete machine learning workflow, including data preparation, preprocessing, model training, model comparison, and evaluation.
