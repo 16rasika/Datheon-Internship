@@ -1,78 +1,19 @@
-Task-3 📊 Customer Churn Analysis and Prediction
-This project was completed as part of my Machine Learning Internship .
+Datheon
+Welcome to the Datheon repository. This project contains a structured 4-week program of machine learning and data science tasks designed to build practical portfolio proof, ranging from classification pipelines to natural language processing[cite: 16].
 
-The objective of the project was to analyze telecom customer data and predict whether a customer is likely to churn, so that businesses can identify at-risk customers and take early retention actions.
+Directory Structure & Tasks
+Below is an overview of the tasks included in this repository. Select file named task-1,task-2,task-3 or task-4 to have a overlook of specific tasks
 
-🎯 Tasks Assigned:
+Task 1 – Multi-Class Benchmark Classification Pipeline (Iris / Wine): Build end-to-end classification pipelines with Scikit-Learn, data normalization, and confusion matrices[cite: 16].
+Task 2 – Real Estate Housing Price Prediction (Ridge & Lasso Regression): Perform continuous regression modeling, feature engineering, and residual error analysis[cite: 16].
+Task 3 – Predictive Customer Churn Classifier (Random Forest & XGBoost): Solve severe class imbalance and optimize ROC-AUC for customer attrition prediction[cite: 16].
+Task 4 – NLP Sentiment Classification on Customer Reviews (TF-IDF): Preprocess raw textual corpus, extract TF-IDF embeddings, and classify review polarity[cite: 16].
 
-1. Data Preparation
-Load the dataset
-Handle missing values
-Encode categorical variables
-Prepare the data for machine learning
-2. Train-Test Split
-Divide the dataset into 80% training data and 20% testing data
-Maintain a representative churn distribution
-3. Feature Selection
-Identify relevant features affecting churn
-Analyze features such as tenure, contract type, monthly charges, and total charges
-4. Model Selection
-Select suitable binary classification models
-Consider models such as Logistic Regression, Random Forest, Decision Tree, or Gradient Boosting
-5. Model Training
-Train the selected models using the training dataset
-Use customer attributes as input and Churn as the target variable
-6. Model Evaluation
-Evaluate models using:
+General Requirements
+Python 3.8+
+pandas, numpy, scikit-learn, seaborn, matplotlib
 
-Accuracy
-Precision
-Recall
-F1-score
-ROC-AUC
-✅ Work Completed for the Internship Task
-To complete the assigned project, I:
-
-Loaded and explored the Telco Customer Churn dataset
-Converted TotalCharges into numeric format
-Handled missing values
-Removed the unnecessary customerID column
-Converted Churn into numerical form
-Identified numerical and categorical features
-Used OneHotEncoder for categorical variables
-Used StandardScaler for numerical variables
-Split the data using an 80:20 ratio with stratification
-Trained Logistic Regression, Random Forest, and XGBoost
-Evaluated all models using the required performance metrics
-Compared the models and selected Logistic Regression as the final model.
-
-🧠 Model Performance
-Model	                        Accuracy   Precision	Recall	F1 Score	ROC-AUC
-Logistic Regression	          0.738	     0.504	    0.783  	0.614   	0.841
-Random Forest               	0.784	     0.623	    0.473	  0.538   	0.819
-XGBoost	                      0.752	      0.526	    0.668	  0.589    	0.819
+Usage
+Navigate into any individual task folder (Task1 through Task4) to find its dedicated code, notebooks, and specific README.md file for execution details.
 
 
-🏆 Final Model Selection
-Logistic Regression was selected as the final model.
-
-Although Random Forest achieved the highest accuracy, Logistic Regression achieved the highest Recall, F1-score, and ROC-AUC.
-
-For churn prediction, Recall is especially important because the goal is to identify as many actual churn customers as possible.
-
-🛠️ Technologies Used
-Python
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Scikit-learn
-XGBoost
-Joblib
-Streamlit
-
-🛠️ SMOTE Application 
-I have added 2 colab file. In task-3 one can see how imbalanced data work.In task.3-smote I applied smote technique to understand how smote work. Why it is important to understand balanceddata and unbalanced dataset.
-
-📌 Conclusion
-The internship task helped me understand the complete machine learning workflow, including data preparation, preprocessing, model training, model comparison, and evaluation.
