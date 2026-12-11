@@ -9,7 +9,7 @@ st.set_page_config(
     layout = "wide",
     initial_sidebar_state= "collapsed"
 )
-
+BASE_DIR = Path(__file__).resolve().parent
 #-- Load train model--#
 
 @st.cache_resource
